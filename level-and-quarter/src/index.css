@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body{ background-color: #084A97; }
+
+@font-face {
+    font-family: "luckiestGUY";
+    src: url("../src/assets/font/LuckiestGuy-Regular.ttf") format("truetype");
+}
+
+@theme{
+    --font-LG:luckiestGUY, "sans-serif";
+    
+
+}
